@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+    border: solid;
+    width: 50;
+    text-decoration:  red underline;
+    font-family: fantasy;
+}
+h3{
+    text-align: start;
+    text-decoration: line-through;
+}
+p{
+    text-align: justify;
+    font-weight: 400;
+}
+h2{
+    font-weight: 800;
+    text-decoration: overline;
+    font-family: Arial, Helvetica, sans-serif;
+}
